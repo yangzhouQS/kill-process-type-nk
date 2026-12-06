@@ -1,0 +1,16 @@
+[package]
+name = "renamer-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+renamer-core.workspace = true
+renamer-services.workspace = true
+renamer-meta.workspace = true
+renamer-script.workspace = true
+renamer-platform.workspace = true
+eframe.workspace = true
+egui.workspace = true
+egui_extras.workspace = true
+camino.workspace = true

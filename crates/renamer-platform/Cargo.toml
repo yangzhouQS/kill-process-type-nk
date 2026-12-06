@@ -1,0 +1,9 @@
+[package]
+name = "renamer-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+renamer-core.workspace = true
+windows.workspace = true

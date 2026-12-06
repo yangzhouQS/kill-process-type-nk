@@ -1,0 +1,15 @@
+[package]
+name = "renamer-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+fancy-regex = { workspace = true }
+camino = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+proptest = "1"
+tempfile = "3"

@@ -1,0 +1,15 @@
+[package]
+name = "renamer-services"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+renamer-core.workspace = true
+renamer-meta.workspace = true
+renamer-script.workspace = true
+camino.workspace = true
+dunce.workspace = true
+rayon.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
