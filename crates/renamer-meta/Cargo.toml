@@ -6,6 +6,9 @@ license.workspace = true
 
 [dependencies]
 renamer-core.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+md-5.workspace = true
+crc32fast.workspace = true
 kamadak-exif.workspace = true
 image.workspace = true
-lofty.workspace = true
